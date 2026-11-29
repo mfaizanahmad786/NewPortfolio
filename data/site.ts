@@ -4,6 +4,8 @@
  * Swap names, links, and blurbs here first.
  */
 
+import { testimonials } from "./testimonials";
+
 export const site = {
   name: "Faizan",
   title: "Faizan",
@@ -74,43 +76,7 @@ export const site = {
     cta: "View All Work",
     href: "/work",
   },
-  testimonials: {
-    heading: "Testimonials",
-    items: [
-      {
-        quote:
-          "Templyo completely changed how I approach building sites in Framer. The templates are not just beautiful, they’re actually structured in a way that makes scaling so much easier.",
-        name: "Yakoub Kashmiri",
-        role: "Marketing Director",
-        avatar: "/media/kAftuUN9iRKwIt9M6RqZo9NS314.jpg",
-        logo: "/media/MG7SSqT3AUbDDMeyGynYFWvAWI.png",
-      },
-      {
-        quote:
-          "I’ve tried dozens of Framer templates, but Templyo stands out. Everything feels intentional, from the layout to the smallest interactions.",
-        name: "Daniel K.",
-        role: "Indie Maker",
-        avatar: "/media/HqoHkPp6dpJFdgMqUKIaAXmy7o.jpg",
-        logo: "/media/yceQCLz3chOtgu2oZRjmfEKjY.png",
-      },
-      {
-        quote:
-          "Templyo saved me weeks of work. I was able to launch my landing page in a day, and it still looks fully custom.",
-        name: "Mark M.",
-        role: "Startup Founder",
-        avatar: "/media/Y9KmJAQ4w53hsc4jJojfokLZ7D8.jpg",
-        logo: "/media/gN85dqTeMmVvE57UMiHhgeL4P4.png",
-      },
-      {
-        quote:
-          "The quality is insane. Clean structure, smooth animations, and super easy to customize. It feels like a premium product from start to finish.",
-        name: "Omar H.",
-        role: "Frontend Developer",
-        avatar: "/media/HH8KrojyxZx6X20z1r13CSwiiWE.jpg",
-        logo: "/media/WsYTUG4cqmLIU4lwbMUQX7FdOY.png",
-      },
-    ],
-  },
+  testimonials,
   contact: {
     heading: "Let’s talk.",
     body: "Have a project or need help? Fill out the form, and we'll get back to you soon.",

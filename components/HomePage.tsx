@@ -337,15 +337,51 @@ export function HomePage({ featured }: { featured: Project[] }) {
                 <div className="absolute inset-0 flex flex-col justify-between rounded-card bg-ink p-5 text-cream [backface-visibility:hidden]">
                   <p className="text-[18px] leading-[1.4] tracking-[-0.04em]">{item.quote}</p>
                   <div className="flex items-center gap-3">
-                    <img src={item.avatar} alt="" className="h-[46px] w-[46px] rounded-full object-cover" />
+                    {item.logo ? (
+                      <span
+                        className={
+                          item.logoBackground === "cream"
+                            ? "grid h-[46px] w-[46px] shrink-0 place-items-center overflow-hidden rounded-full bg-cream p-1.5"
+                            : "grid h-[46px] w-[46px] shrink-0 place-items-center overflow-hidden rounded-full"
+                        }
+                      >
+                        <img
+                          src={item.logo}
+                          alt=""
+                          className={item.logoBackground === "cream" ? "h-full w-full object-contain" : "h-full w-full object-cover"}
+                        />
+                      </span>
+                    ) : (
+                      <span className="grid h-[46px] w-[46px] shrink-0 place-items-center rounded-full bg-cream text-[14px] font-semibold tracking-[-0.04em] text-ink">
+                        {item.initials}
+                      </span>
+                    )}
                     <div>
                       <p className="text-[16px] tracking-[-0.04em]">{item.name}</p>
-                      <p className="text-[16px] font-light tracking-[-0.04em] text-cream/80">{item.role}</p>
+                      <p className="text-[16px] font-light tracking-[-0.04em] text-cream/80">{item.company}</p>
                     </div>
                   </div>
                 </div>
                 <div className="absolute inset-0 grid place-items-center rounded-card bg-ink [backface-visibility:hidden] [transform:rotateY(180deg)]">
-                  <img src={item.logo} alt="" className="h-16 w-16 rounded-xl object-cover" />
+                  {item.logo ? (
+                    <div
+                      className={
+                        item.logoBackground === "cream"
+                          ? "grid h-24 w-24 place-items-center overflow-hidden rounded-xl bg-cream p-3"
+                          : "grid h-24 w-24 place-items-center overflow-hidden rounded-xl"
+                      }
+                    >
+                      <img
+                        src={item.logo}
+                        alt={item.company}
+                        className={item.logoBackground === "cream" ? "h-full w-full object-contain" : "h-full w-full object-cover"}
+                      />
+                    </div>
+                  ) : (
+                    <div className="grid h-24 w-24 place-items-center rounded-xl bg-cream text-[28px] font-semibold tracking-[-0.04em] text-ink">
+                      {item.initials}
+                    </div>
+                  )}
                 </div>
               </motion.div>
             </article>
