@@ -1,4 +1,140 @@
 {
+  "speedspeak": [
+    {
+      "type": "h1",
+      "text": "Speed Speak"
+    },
+    {
+      "type": "p",
+      "text": "Category"
+    },
+    {
+      "type": "p",
+      "text": "Marketing Website"
+    },
+    {
+      "type": "p",
+      "text": "/"
+    },
+    {
+      "type": "p",
+      "text": "Year"
+    },
+    {
+      "type": "p",
+      "text": "2025–2026"
+    },
+    {
+      "type": "p",
+      "text": "/"
+    },
+    {
+      "type": "p",
+      "text": "Live Link"
+    },
+    {
+      "type": "p",
+      "text": "A marketing website for Speed Speak, a UK translation and interpreting company. Built as Frontend Developer in 2025–2026, it presents certified translation and interpreting across the UK, in up to 150 languages."
+    },
+    {
+      "type": "img",
+      "src": "/media/speedspeak-cover.webp",
+      "alt": null
+    },
+    {
+      "type": "h2",
+      "text": "About the Project"
+    },
+    {
+      "type": "p",
+      "text": "Speed Speak is a UK translation and interpreting company. I built the live marketing site as Frontend Developer — a multi-page website that introduces the company and makes its services easy to explore."
+    },
+    {
+      "type": "p",
+      "text": "The site covers services, interpreting, translation, languages, pricing, about, and contact, along with a Get a Quote path and a booking flow. A featured section on the homepage introduces the company’s latest app booking experience."
+    },
+    {
+      "type": "h2",
+      "text": "From First Greeting to a Quote"
+    },
+    {
+      "type": "p",
+      "text": "The site is designed to feel calm and clear from the first screen. A cream page, navy and light-blue brand colour, and steady typography keep the offer easy to read, while the homepage leads naturally into service pages, language information, pricing, or a quote request."
+    },
+    {
+      "type": "img",
+      "src": "/media/speedspeak-industries.webp",
+      "alt": null
+    },
+    {
+      "type": "img",
+      "src": "/media/speedspeak-devices.webp",
+      "alt": null
+    },
+    {
+      "type": "h2",
+      "text": "Visual System"
+    },
+    {
+      "type": "p",
+      "text": "The interface is built around a few distinctive pieces: a pill-shaped navigation bar, a carousel of national flags, and a multilingual greeting ticker with lines such as Hola, Bonjour, and 你好. Together they signal a company that works across languages, without crowding the page."
+    },
+    {
+      "type": "p",
+      "text": "The same system carries through the marketing pages, so the brand stays consistent from the homepage through to contact."
+    },
+    {
+      "type": "h2",
+      "text": "Built to Work on Every Screen"
+    },
+    {
+      "type": "p",
+      "text": "The site is a responsive Webflow build, designed so the hero, services, and booking sections stay clear on desktop and on a phone. Layouts tighten carefully at smaller breakpoints, and the pill nav, flag imagery, and typography remain legible throughout."
+    },
+    {
+      "type": "img",
+      "src": "/media/speedspeak-scroll.webp",
+      "alt": null
+    },
+    {
+      "type": "h2",
+      "text": "A Site That Invites the Next Step"
+    },
+    {
+      "type": "p",
+      "text": "The result is a complete public presence for Speed Speak: the story, the services, and a straightforward way to request a quote or start a booking — all in one live site."
+    },
+    {
+      "type": "h2",
+      "text": "More Projects"
+    },
+    {
+      "type": "img",
+      "src": "https://framerusercontent.com/images/VNXQLcPHw9VbVzy6BDpZ8pUsaU.png",
+      "alt": null
+    },
+    {
+      "type": "h3",
+      "text": "Damas"
+    },
+    {
+      "type": "p",
+      "text": "Agency Framer Template"
+    },
+    {
+      "type": "img",
+      "src": "https://framerusercontent.com/images/WgEHVRrQs62rgxlzrnXJJ8rr4.png",
+      "alt": null
+    },
+    {
+      "type": "h3",
+      "text": "Najm"
+    },
+    {
+      "type": "p",
+      "text": "SaaS Framer Template"
+    }
+  ],
   "damas": [
     {
       "type": "h1",

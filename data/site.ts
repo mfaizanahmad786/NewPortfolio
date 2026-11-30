@@ -110,6 +110,7 @@ export const site = {
 };
 
 export const projectOrder = [
+  "speedspeak",
   "damas",
   "najm",
   "kavi",
@@ -120,6 +121,7 @@ export const projectOrder = [
 ] as const;
 
 export const liveLinks: Record<string, string> = {
+  speedspeak: "https://www.speedspeak.co.uk/",
   damas: "https://framer.link/KhRj2A5?duplicateType=siteTemplate",
   najm: "https://framer.link/iij2V3q?duplicateType=siteTemplate",
   kavi: "https://kavi-template.framer.website/",
