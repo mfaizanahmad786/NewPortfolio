@@ -73,6 +73,7 @@ function parseProject(slug: string, subtitle: string): Omit<Project, "related"> 
 
 const subtitles: Record<string, string> = {
   speedspeak: "Website & Booking System",
+  "trexfer-pos": "POS & ERP Web App",
   damas: "Agency Framer Template",
   najm: "SaaS Framer Template",
   kavi: "AI Framer Template",

@@ -127,8 +127,149 @@
     },
     {
       "type": "img",
-      "src": "https://framerusercontent.com/images/VNXQLcPHw9VbVzy6BDpZ8pUsaU.png",
-      "alt": null
+      "src": "/media/pos-cover.webp"
+    },
+    {
+      "type": "h3",
+      "text": "Trexfer POS"
+    },
+    {
+      "type": "p",
+      "text": "POS & ERP Web App"
+    },
+    {
+      "type": "img",
+      "src": "https://framerusercontent.com/images/VNXQLcPHw9VbVzy6BDpZ8pUsaU.png"
+    },
+    {
+      "type": "h3",
+      "text": "Damas"
+    },
+    {
+      "type": "p",
+      "text": "Agency Framer Template"
+    }
+  ],
+  "trexfer-pos": [
+    {
+      "type": "h1",
+      "text": "Trexfer POS"
+    },
+    {
+      "type": "p",
+      "text": "Category"
+    },
+    {
+      "type": "p",
+      "text": "POS & ERP Web App"
+    },
+    {
+      "type": "p",
+      "text": "/"
+    },
+    {
+      "type": "p",
+      "text": "Year"
+    },
+    {
+      "type": "p",
+      "text": "—"
+    },
+    {
+      "type": "p",
+      "text": "/"
+    },
+    {
+      "type": "p",
+      "text": "Live Link"
+    },
+    {
+      "type": "p",
+      "text": "A POS and ERP web application with a checkout terminal, receipts, reports, product and stock management, and staff roles with per-action permissions."
+    },
+    {
+      "type": "img",
+      "src": "/media/pos-cover.webp"
+    },
+    {
+      "type": "h2",
+      "text": "About the Project"
+    },
+    {
+      "type": "p",
+      "text": "Trexfer POS is a web application that combines a point-of-sale terminal with day-to-day store operations. Checkout, the product catalogue, reporting, and staff management live in the same app, alongside ERP modules for Inventory, Suppliers, Purchase Orders, and Invoices."
+    },
+    {
+      "type": "h2",
+      "text": "The POS Terminal"
+    },
+    {
+      "type": "p",
+      "text": "The terminal is built for taking sales on the shop floor. Products can be found by search or barcode scan, and filtered by All, Accessories, Clothing, Electronics, or Food & Drink. Each item shows a price and a stock count. The ticket includes a subtotal, tax, and total, and payment can be taken as Cash, Card, Credit, or Split. Orders can be held and picked up later, and a Table action sits alongside the scan and hold controls."
+    },
+    {
+      "type": "h2",
+      "text": "From Sale to Receipt"
+    },
+    {
+      "type": "p",
+      "text": "When a sale is completed, the terminal offers New Sale, Print Receipt, Print Invoice, and Email receipt. The receipt records the order, the customer, whether it was dine-in, the total, cash received and change, how it was paid, who served it, and the line items, with an optional receipt note."
+    },
+    {
+      "type": "img",
+      "src": "/media/pos-sale.webp"
+    },
+    {
+      "type": "h2",
+      "text": "Reports"
+    },
+    {
+      "type": "p",
+      "text": "A reports dashboard brings store activity together in one place. Revenue detail covers gross revenue, tax collected, tips, and discounts. Orders and refunds show totals for completed and cancelled orders, average order value, and ledger net. A revenue trend chart tracks daily net revenue, a payment mix breaks sales down by cash, card, and credit, and the page also includes an order completion funnel and a financial waterfall from revenue to net profit."
+    },
+    {
+      "type": "img",
+      "src": "/media/pos-reports.webp"
+    },
+    {
+      "type": "h2",
+      "text": "Products and Stock"
+    },
+    {
+      "type": "p",
+      "text": "The products page is a searchable table of the catalogue, with name, SKU, price, stock, how many have been sold, category, and status. Low stock is highlighted in red. Products can be imported or added, and each row has view, edit, and delete actions."
+    },
+    {
+      "type": "img",
+      "src": "/media/pos-products.webp"
+    },
+    {
+      "type": "h2",
+      "text": "Roles and Permissions"
+    },
+    {
+      "type": "p",
+      "text": "Staff are added as a Cashier, Manager, or Admin, with a name, email, password, and location. Action permissions control who can apply discounts, override prices, cancel orders, and issue refunds. Tab access is set per person, with presets for POS only, a cashier default, or all tabs. Settings, Reports, and Cashiers stay off by default and have to be turned on explicitly."
+    },
+    {
+      "type": "img",
+      "src": "/media/pos-cashier.webp"
+    },
+    {
+      "type": "h2",
+      "text": "A Till and the Store Around It"
+    },
+    {
+      "type": "p",
+      "text": "Together, the terminal, receipts, reports, catalogue, and staff controls make up a single web app for running the till and the operations around it."
+    },
+    {
+      "type": "h2",
+      "text": "More Projects"
+    },
+    {
+      "type": "img",
+      "src": "https://framerusercontent.com/images/VNXQLcPHw9VbVzy6BDpZ8pUsaU.png"
     },
     {
       "type": "h3",
@@ -140,8 +281,7 @@
     },
     {
       "type": "img",
-      "src": "https://framerusercontent.com/images/WgEHVRrQs62rgxlzrnXJJ8rr4.png",
-      "alt": null
+      "src": "https://framerusercontent.com/images/WgEHVRrQs62rgxlzrnXJJ8rr4.png"
     },
     {
       "type": "h3",
