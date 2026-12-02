@@ -28,19 +28,27 @@ export default async function WorkDetail({ params }: { params: Promise<{ slug: s
         <div>
           <div className="flex gap-10 text-[13px] tracking-[-0.02em] text-ink/45">
             <span className="w-40">Category</span>
-            <span>Year</span>
+            {/\d{4}/.test(project.year) && <span>Year</span>}
           </div>
           <div className="mt-2 flex flex-wrap items-center gap-3 text-[16px] tracking-[-0.02em]">
             <span className="w-40">{project.category}</span>
-            <span className="text-ink/35">/</span>
-            <span>{project.year}</span>
-            <span className="text-ink/35">/</span>
-            <a href={project.liveUrl} target="_blank" rel="noreferrer" className="inline-flex items-center gap-2 hover:opacity-70">
-              Live Link
-              <span className="grid h-7 w-7 place-items-center rounded-[8px] border border-ink">
-                <ArrowIcon />
-              </span>
-            </a>
+            {/\d{4}/.test(project.year) && (
+              <>
+                <span className="text-ink/35">/</span>
+                <span>{project.year}</span>
+              </>
+            )}
+            {project.liveUrl?.startsWith("http") && (
+              <>
+                <span className="text-ink/35">/</span>
+                <a href={project.liveUrl} target="_blank" rel="noreferrer" className="inline-flex items-center gap-2 hover:opacity-70">
+                  Live Link
+                  <span className="grid h-7 w-7 place-items-center rounded-[8px] border border-ink">
+                    <ArrowIcon />
+                  </span>
+                </a>
+              </>
+            )}
           </div>
         </div>
         <p className="max-w-[420px] text-[16px] leading-[1.5] tracking-[-0.02em]">{project.summary}</p>
