@@ -1,5 +1,5 @@
 import raw from "@/data/content.json";
-import { liveLinks, projectOrder } from "@/data/site";
+import { liveLinks, liveNotes, projectOrder } from "@/data/site";
 
 export type RawBlock = {
   type: string;
@@ -16,6 +16,7 @@ export type Project = {
   year: string;
   summary: string;
   liveUrl: string;
+  liveNote: string;
   image: string;
   subtitle: string;
   blocks: RawBlock[];
@@ -64,6 +65,7 @@ function parseProject(slug: string, subtitle: string): Omit<Project, "related"> 
     year,
     summary,
     liveUrl: liveLinks[slug] ?? "#",
+    liveNote: liveNotes[slug] ?? "",
     image: firstImage?.src ? media(firstImage.src) : "",
     subtitle,
     blocks: body.filter((b) => !(b.type === "p" && ["Category", "Year", "Live Link", "/", category, year, summary].includes(b.text ?? ""))),
@@ -94,6 +96,7 @@ export const projects: Project[] = projectDrafts.map((p) => ({
   year: p.year,
   summary: p.summary,
   liveUrl: p.liveUrl,
+  liveNote: p.liveNote,
   image: p.image,
   subtitle: p.subtitle,
   blocks: p.blocks,
