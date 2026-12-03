@@ -38,7 +38,7 @@ export default async function WorkDetail({ params }: { params: Promise<{ slug: s
                 <span>{project.year}</span>
               </>
             )}
-            {project.liveUrl?.startsWith("http") && (
+            {project.liveUrl?.startsWith("http") ? (
               <>
                 <span className="text-ink/35">/</span>
                 <a href={project.liveUrl} target="_blank" rel="noreferrer" className="inline-flex items-center gap-2 hover:opacity-70">
@@ -48,7 +48,12 @@ export default async function WorkDetail({ params }: { params: Promise<{ slug: s
                   </span>
                 </a>
               </>
-            )}
+            ) : project.liveNote ? (
+              <>
+                <span className="text-ink/35">/</span>
+                <span>{project.liveNote}</span>
+              </>
+            ) : null}
           </div>
         </div>
         <p className="max-w-[420px] text-[16px] leading-[1.5] tracking-[-0.02em]">{project.summary}</p>

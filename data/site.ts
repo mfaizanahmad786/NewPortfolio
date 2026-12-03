@@ -131,3 +131,8 @@ export const liveLinks: Record<string, string> = {
   abjad: "https://framer.link/7SZ272J?duplicateType=siteTemplate",
   fasselh: "https://framer.link/QI5toer?duplicateType=siteTemplate",
 };
+
+export const liveNotes: Record<string, string> = {
+  "trexfer-pos": "Confidential, no public link",
+};
+
