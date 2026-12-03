@@ -403,7 +403,7 @@ export function HomePage({ featured }: { featured: Project[] }) {
                 key={social.label}
                 href={social.href}
                 target="_blank"
-                rel="noreferrer"
+                rel="noopener noreferrer"
                 aria-label={social.label}
                 className="grid h-10 w-10 place-items-center rounded-[8px] bg-ink/10 text-ink transition-colors hover:bg-accent hover:text-cream"
               >

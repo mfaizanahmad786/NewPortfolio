@@ -14,10 +14,8 @@ export const site = {
   email: "mfaizanahmad009@gmail.com",
   emailHref: "mailto:mfaizanahmad009@gmail.com",
   socials: [
-    { label: "X", href: "https://x.com/" },
-    { label: "Instagram", href: "https://www.instagram.com/" },
-    { label: "LinkedIn", href: "https://www.linkedin.com/" },
-    { label: "YouTube", href: "https://www.youtube.com/" },
+    { label: "LinkedIn", href: "https://www.linkedin.com/in/muhammad-faizan-ahmad-a8b886308/" },
+    { label: "GitHub", href: "https://github.com/mfaizanahmad786" },
   ],
   nav: [
     { label: "Home", href: "/#hero-section" },
