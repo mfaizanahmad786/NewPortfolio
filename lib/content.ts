@@ -78,6 +78,7 @@ const subtitles: Record<string, string> = {
   "trexfer-pos": "POS & ERP Web App",
   damas: "Agency Framer Template",
   najm: "SaaS Framer Template",
+  "khatm-quran-app": "Flutter Quran Reading App",
   kavi: "AI Framer Template",
   sham: "Studio Framer Template",
   aiwings: "Generate Images & Videos in Your AI Agent",

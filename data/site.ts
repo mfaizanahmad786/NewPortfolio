@@ -112,6 +112,7 @@ export const projectOrder = [
   "trexfer-pos",
   "damas",
   "najm",
+  "khatm-quran-app",
   "kavi",
   "sham",
   "aiwings",
@@ -132,5 +133,6 @@ export const liveLinks: Record<string, string> = {
 
 export const liveNotes: Record<string, string> = {
   "trexfer-pos": "Confidential, no public link",
+  "khatm-quran-app": "Private repository, no public link",
 };
 

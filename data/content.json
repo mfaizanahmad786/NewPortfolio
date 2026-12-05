@@ -1395,5 +1395,159 @@
       "type": "p",
       "text": "SaaS Framer Template"
     }
+  ],
+  "khatm-quran-app": [
+    {
+      "type": "h1",
+      "text": "Khatm"
+    },
+    {
+      "type": "p",
+      "text": "Category"
+    },
+    {
+      "type": "p",
+      "text": "Mobile App"
+    },
+    {
+      "type": "p",
+      "text": "/"
+    },
+    {
+      "type": "p",
+      "text": "Year"
+    },
+    {
+      "type": "p",
+      "text": "—"
+    },
+    {
+      "type": "p",
+      "text": "/"
+    },
+    {
+      "type": "p",
+      "text": "Live Link"
+    },
+    {
+      "type": "p",
+      "text": "A Flutter app for completing the Quran by a self-set deadline, with a daily reading plan, a page-by-page Mushaf reader, and progress tracking."
+    },
+    {
+      "type": "img",
+      "src": "/media/khatm-cover.webp"
+    },
+    {
+      "type": "h2",
+      "text": "About the Project"
+    },
+    {
+      "type": "p",
+      "text": "Khatm is a Quran reading app for people who want to complete a khatm, a full reading of the Quran, by a deadline they choose themselves. It brings a daily reading plan, a Mushaf reader, and progress tracking into one app, in light and dark themes."
+    },
+    {
+      "type": "h2",
+      "text": "Home and Daily Reading"
+    },
+    {
+      "type": "p",
+      "text": "The home tab greets the reader and shows their reading streak. A Today’s Reading card names the surah and page range for the day, with a ring for how much of it is done. Below it sit the khatm goal with days remaining and a progress bar, a monthly activity calendar where tapping a day shows the pages and Juz read, and a Coming Up list of the next readings."
+    },
+    {
+      "type": "img",
+      "src": "/media/khatm-home.webp"
+    },
+    {
+      "type": "h2",
+      "text": "Browsing and Reading the Quran"
+    },
+    {
+      "type": "p",
+      "text": "The Quran tab holds a Last Read card with a Resume button, and two lists: all 114 surahs and all 30 Juz, with their Arabic names. Opening a surah starts the reader, which shows IndoPak-style Mushaf pages in an Arabic Nastaleeq font, with a surah banner, the Bismillah, and numbered ayah markers. Readers swipe or use Previous and Next to move between pages, and a Complete button appears on the last page of a reading."
+    },
+    {
+      "type": "img",
+      "src": "/media/khatm-quran.webp"
+    },
+    {
+      "type": "h2",
+      "text": "Finishing a Reading"
+    },
+    {
+      "type": "p",
+      "text": "Completing a reading opens a celebration screen with an animated checkmark, the words “Alhamdulillah” and “Reading complete”, a streak badge, and a summary of the surah, Juz, pages and ayahs just read."
+    },
+    {
+      "type": "img",
+      "src": "/media/khatm-completion.webp"
+    },
+    {
+      "type": "h2",
+      "text": "The Khatm Path"
+    },
+    {
+      "type": "p",
+      "text": "The Progress tab turns the khatm into a winding path of 30 Juz. Finished Juz are marked with a check, the current one with a star and a Start label, and the rest stay locked. A summary card shows the percentage complete, pages read out of 604, days left, and a badge for whether the reader is on pace."
+    },
+    {
+      "type": "img",
+      "src": "/media/khatm-path.webp"
+    },
+    {
+      "type": "h2",
+      "text": "Light and Dark"
+    },
+    {
+      "type": "p",
+      "text": "The whole app has a light theme in cream and forest green and a dark theme in deep green. The theme can be switched from the side drawer or from Settings, which also lists reading and notification options."
+    },
+    {
+      "type": "img",
+      "src": "/media/khatm-themes.webp"
+    },
+    {
+      "type": "h2",
+      "text": "How It Is Built"
+    },
+    {
+      "type": "p",
+      "text": "Khatm is built with Flutter and Dart. Riverpod manages state, go_router handles the tabbed navigation, and the Quran text and page layout are read from SQLite databases bundled inside the app with sqflite, so the reading itself does not need a connection. The completion checkmark is a Lottie animation and the interface uses Plus Jakarta Sans."
+    },
+    {
+      "type": "h2",
+      "text": "Where It Stands"
+    },
+    {
+      "type": "p",
+      "text": "This is the frontend of the app. The home, progress and settings screens currently run on sample data rather than a live account, and a backend is not part of this build. The reader, the surah and Juz lists, the themes and the navigation are all working screens."
+    },
+    {
+      "type": "h2",
+      "text": "More Projects"
+    },
+    {
+      "type": "img",
+      "src": "https://framerusercontent.com/images/VNXQLcPHw9VbVzy6BDpZ8pUsaU.png"
+    },
+    {
+      "type": "h3",
+      "text": "Damas"
+    },
+    {
+      "type": "p",
+      "text": "Agency Framer Template"
+    },
+    {
+      "type": "img",
+      "src": "https://framerusercontent.com/images/WgEHVRrQs62rgxlzrnXJJ8rr4.png"
+    },
+    {
+      "type": "h3",
+      "text": "Najm"
+    },
+    {
+      "type": "p",
+      "text": "SaaS Framer Template"
+    }
   ]
 }
