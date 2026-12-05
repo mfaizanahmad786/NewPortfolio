@@ -110,9 +110,9 @@ export const site = {
 export const projectOrder = [
   "speedspeak",
   "trexfer-pos",
-  "damas",
-  "najm",
   "khatm-quran-app",
+  "najm",
+  "damas",
   "kavi",
   "sham",
   "aiwings",
