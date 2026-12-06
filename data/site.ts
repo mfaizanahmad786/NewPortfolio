@@ -118,6 +118,7 @@ export const projectOrder = [
   "aiwings",
   "abjad",
   "fasselh",
+  "sigmen-website",
 ] as const;
 
 export const liveLinks: Record<string, string> = {
@@ -127,6 +128,7 @@ export const liveLinks: Record<string, string> = {
   kavi: "https://kavi-template.framer.website/",
   sham: "https://framer.link/Kf2Jejr?duplicateType=siteTemplate",
   aiwings: "https://aiwings.io/",
+  "sigmen-website": "https://sigmen.vercel.app/",
   abjad: "https://framer.link/7SZ272J?duplicateType=siteTemplate",
   fasselh: "https://framer.link/QI5toer?duplicateType=siteTemplate",
 };

@@ -84,6 +84,7 @@ const subtitles: Record<string, string> = {
   aiwings: "Generate Images & Videos in Your AI Agent",
   abjad: "AI Framer Template",
   fasselh: "Environmental Framer Template",
+  "sigmen-website": "Elevator Company Website",
 };
 
 const projectDrafts = projectOrder.map((slug) => parseProject(slug, subtitles[slug] ?? ""));
