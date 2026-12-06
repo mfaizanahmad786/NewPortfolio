@@ -111,6 +111,7 @@ export const projectOrder = [
   "speedspeak",
   "trexfer-pos",
   "khatm-quran-app",
+  "sigmen-website",
   "najm",
   "damas",
   "kavi",
@@ -118,7 +119,6 @@ export const projectOrder = [
   "aiwings",
   "abjad",
   "fasselh",
-  "sigmen-website",
 ] as const;
 
 export const liveLinks: Record<string, string> = {
