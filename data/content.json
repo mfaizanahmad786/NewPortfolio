@@ -1541,5 +1541,172 @@
       "type": "p",
       "text": "SaaS Framer Template"
     }
+  ],
+  "sigmen-website": [
+    {
+      "type": "h1",
+      "text": "Sigmen"
+    },
+    {
+      "type": "p",
+      "text": "Category"
+    },
+    {
+      "type": "p",
+      "text": "Business Website"
+    },
+    {
+      "type": "p",
+      "text": "/"
+    },
+    {
+      "type": "p",
+      "text": "Year"
+    },
+    {
+      "type": "p",
+      "text": "2026"
+    },
+    {
+      "type": "p",
+      "text": "/"
+    },
+    {
+      "type": "p",
+      "text": "Live Link"
+    },
+    {
+      "type": "p",
+      "text": "A multi-page marketing website for Sigmen, an elevator and lift company, with pages for services, the team and contact, and a quote form that emails each enquiry to the company."
+    },
+    {
+      "type": "img",
+      "src": "/media/sigmen-cover.webp"
+    },
+    {
+      "type": "h2",
+      "text": "About the Project"
+    },
+    {
+      "type": "p",
+      "text": "Sigmen is an elevator and lift company that offers installation, maintenance, modernization, repair, inspection and consultation. I built its business website: five pages covering home, about, services, team and contact, with a quote form that sends enquiries straight to the company’s inbox."
+    },
+    {
+      "type": "p",
+      "text": "The look is inspired by a Framer theme. A navy and orange palette, large uppercase headlines, mono-spaced section labels and lift photography run through every page."
+    },
+    {
+      "type": "h2",
+      "text": "The Home Page"
+    },
+    {
+      "type": "p",
+      "text": "The home page opens on a Powering Your Lifts headline with a small lobby photo set inline, a short description of the company and a Get Started button. A banner below it announces remote monitoring of lifts as coming soon."
+    },
+    {
+      "type": "p",
+      "text": "From there the page moves through an About section with lift photography, a stats bar, a services section that shows each service with its own image, a Reliable Elevator Solutions gallery, a row of client logos and the quote form."
+    },
+    {
+      "type": "img",
+      "src": "/media/sigmen-about.webp",
+      "alt": null
+    },
+    {
+      "type": "h2",
+      "text": "Services"
+    },
+    {
+      "type": "p",
+      "text": "The services page covers six services: Installation, Maintenance, Modernization, Repair / Rescue, Inspection and Consultation. Each one gets a short summary, a checklist of what is included and its own photograph, and the pills at the top of the page jump straight to a service."
+    },
+    {
+      "type": "p",
+      "text": "The service list lives in one data file. The home page slider, the services page and the quote form’s service menu all read from it, so they cannot drift apart."
+    },
+    {
+      "type": "img",
+      "src": "/media/sigmen-services.webp",
+      "alt": null
+    },
+    {
+      "type": "h2",
+      "text": "How the Company Works"
+    },
+    {
+      "type": "p",
+      "text": "The about page lays out the process in six steps: Consultation, Site Survey & Design, Material Delivery Onsite, Installation, Testing & Handover, and Maintenance & Support. It sits beside a mission and vision section, client logos and a short FAQ on services, emergency calls, certification, repair costs and warranties."
+    },
+    {
+      "type": "img",
+      "src": "/media/sigmen-process.webp",
+      "alt": null
+    },
+    {
+      "type": "h2",
+      "text": "Requesting a Quote"
+    },
+    {
+      "type": "p",
+      "text": "The quote form asks for name, phone, city, service, building type, project status, and whether the visitor is an owner, contractor or third party, with an optional preferred call date and time. A collapsible section takes technical specs for people who already have them, such as floors, door size and type, shaft and pit dimensions, travel height, lift origin and lift type."
+    },
+    {
+      "type": "p",
+      "text": "Submissions go to an API route that checks the required fields and the phone format on the server, caps field length, ignores any field it does not recognise, escapes the values and rate-limits repeated hits. It then sends the enquiry by email through Resend. A Chat on WhatsApp button opens a chat with a prefilled message, and the same button floats on every page."
+    },
+    {
+      "type": "img",
+      "src": "/media/sigmen-quote.webp",
+      "alt": null
+    },
+    {
+      "type": "h2",
+      "text": "Built to Work on Every Screen"
+    },
+    {
+      "type": "p",
+      "text": "Layouts are responsive, so the headline, the service pills and the photography stack cleanly on a phone. Smooth scrolling comes from Lenis, section reveals from Framer Motion, and the services and team pages respect the visitor’s reduced-motion setting."
+    },
+    {
+      "type": "img",
+      "src": "/media/sigmen-scroll.webp",
+      "alt": null
+    },
+    {
+      "type": "h2",
+      "text": "How It Is Built"
+    },
+    {
+      "type": "p",
+      "text": "The site is built with Next.js and React in TypeScript, styled with Tailwind CSS. Headings use Unbounded, body text uses Inter and labels use Fragment Mono. Framer Motion handles animation, Lenis the smooth scroll, React Icons the icons, and Resend sends the enquiry emails. It is deployed on Vercel."
+    },
+    {
+      "type": "h2",
+      "text": "More Projects"
+    },
+    {
+      "type": "img",
+      "src": "/media/speedspeak-cover.webp"
+    },
+    {
+      "type": "h3",
+      "text": "Speed Speak"
+    },
+    {
+      "type": "p",
+      "text": "Website & Booking System"
+    },
+    {
+      "type": "img",
+      "src": "/media/pos-cover.webp"
+    },
+    {
+      "type": "h3",
+      "text": "Trexfer POS"
+    },
+    {
+      "type": "p",
+      "text": "POS & ERP Web App"
+    }
   ]
 }
