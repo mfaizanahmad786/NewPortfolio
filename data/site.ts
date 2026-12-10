@@ -112,6 +112,7 @@ export const projectOrder = [
   "trexfer-pos",
   "khatm-quran-app",
   "sigmen-website",
+  "brosplit",
   "najm",
   "damas",
   "kavi",
@@ -129,8 +130,16 @@ export const liveLinks: Record<string, string> = {
   sham: "https://framer.link/Kf2Jejr?duplicateType=siteTemplate",
   aiwings: "https://aiwings.io/",
   "sigmen-website": "https://www.sigmen.com/",
+  brosplit: "https://brosplit.fit/",
   abjad: "https://framer.link/7SZ272J?duplicateType=siteTemplate",
   fasselh: "https://framer.link/QI5toer?duplicateType=siteTemplate",
+};
+
+export type ExtraLink = { label: string; url: string };
+
+// Optional additional links shown beside the Live Link on a project page.
+export const extraLinks: Record<string, ExtraLink[]> = {
+  brosplit: [{ label: "Instagram", url: "https://www.instagram.com/brospllit/" }],
 };
 
 export const liveNotes: Record<string, string> = {

@@ -1708,5 +1708,164 @@
       "type": "p",
       "text": "POS & ERP Web App"
     }
+  ],
+  "brosplit": [
+    {
+      "type": "h1",
+      "text": "BroSplit"
+    },
+    {
+      "type": "p",
+      "text": "Category"
+    },
+    {
+      "type": "p",
+      "text": "Brand Website"
+    },
+    {
+      "type": "p",
+      "text": "/"
+    },
+    {
+      "type": "p",
+      "text": "Year"
+    },
+    {
+      "type": "p",
+      "text": "—"
+    },
+    {
+      "type": "p",
+      "text": "/"
+    },
+    {
+      "type": "p",
+      "text": "Live Link"
+    },
+    {
+      "type": "p",
+      "text": "A one-page brand website for BroSplit, a fresh protein shake maker in Islamabad, that tells its story, shows where its fridges are and points visitors to its Instagram."
+    },
+    {
+      "type": "img",
+      "src": "/media/brosplit-cover.webp"
+    },
+    {
+      "type": "h2",
+      "text": "About the Project"
+    },
+    {
+      "type": "p",
+      "text": "BroSplit makes fresh, ready-to-drink protein shakes in Islamabad for people who care about what they put in their body. Its website is a single scrolling page that moves from the brand’s story to the product, to where you can find a shake, to what comes next, with a short privacy page and a link to its Instagram account."
+    },
+    {
+      "type": "p",
+      "text": "The page is built around a charcoal, coral, sage green and cream palette, with tall condensed headlines, small handwritten notes and a grainy paper texture across every section."
+    },
+    {
+      "type": "h2",
+      "text": "What It Makes"
+    },
+    {
+      "type": "p",
+      "text": "The page opens on a hadith in Arabic and English over a slow, dark background, then lands on the BroSplit wordmark and its You Are What You Eat tagline. A coral section follows with a big Fresh Protein Shakes headline, a short line about making them from real ingredients, and a row of three stat tiles for protein, bottle size and mixing, with a small handwritten note on the first tile."
+    },
+    {
+      "type": "img",
+      "src": "/media/brosplit-make.webp",
+      "alt": null
+    },
+    {
+      "type": "h2",
+      "text": "Find a Fridge"
+    },
+    {
+      "type": "p",
+      "text": "The next section is titled Open the Fridge, in three numbered steps: finish your set, open the fridge, grab a cold one. BroSplit stocks fridges inside gyms around Islamabad, so the shake is already waiting where people train."
+    },
+    {
+      "type": "p",
+      "text": "A hand-drawn grid map of Islamabad sectors sits beside the text, with the first fridge locations highlighted in coral and a handwritten label that says Our first fridges."
+    },
+    {
+      "type": "img",
+      "src": "/media/brosplit-fridge.webp",
+      "alt": null
+    },
+    {
+      "type": "h2",
+      "text": "Where It Is Going"
+    },
+    {
+      "type": "p",
+      "text": "A sage green section titled Shakes Are Just the Start says what BroSplit wants to do in Islamabad: make fresh, real food and drinks the easy choice, with protein shakes first and healthier food next."
+    },
+    {
+      "type": "img",
+      "src": "/media/brosplit-start.webp",
+      "alt": null
+    },
+    {
+      "type": "h2",
+      "text": "Watching It Happen"
+    },
+    {
+      "type": "p",
+      "text": "The Tried It Yet section asks visitors to scan the QR code on their bottle and say what they think. Beside it, two tilted previews of the brand’s Instagram reels carry a Watch on Instagram button, and a Follow Us on Instagram to See the Full Journey link sits underneath."
+    },
+    {
+      "type": "img",
+      "src": "/media/brosplit-tried.webp",
+      "alt": null
+    },
+    {
+      "type": "h2",
+      "text": "Built to Work on Every Screen"
+    },
+    {
+      "type": "p",
+      "text": "On a phone the page keeps its look: the BroSplit wordmark and its You Are What You Eat tagline open the page, the stat tiles stack into a column, the fridge map sits under the text and the two reel previews stay side by side. Sections stack over each other as you scroll and the body text fades in word by word."
+    },
+    {
+      "type": "img",
+      "src": "/media/brosplit-phones.webp",
+      "alt": null
+    },
+    {
+      "type": "h2",
+      "text": "How It Is Built"
+    },
+    {
+      "type": "p",
+      "text": "The site is a Next.js app served from Vercel. Headlines use Bebas Neue, body text uses Inter, handwritten notes use Amatic SC, the Arabic text uses Amiri and the large footer wordmark uses Big Shoulders."
+    },
+    {
+      "type": "h2",
+      "text": "More Projects"
+    },
+    {
+      "type": "img",
+      "src": "/media/sigmen-cover.webp"
+    },
+    {
+      "type": "h3",
+      "text": "Sigmen"
+    },
+    {
+      "type": "p",
+      "text": "Elevator Company Website"
+    },
+    {
+      "type": "img",
+      "src": "/media/speedspeak-cover.webp"
+    },
+    {
+      "type": "h3",
+      "text": "Speed Speak"
+    },
+    {
+      "type": "p",
+      "text": "Website & Booking System"
+    }
   ]
 }
