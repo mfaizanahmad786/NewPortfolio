@@ -54,6 +54,17 @@ export default async function WorkDetail({ params }: { params: Promise<{ slug: s
                 <span>{project.liveNote}</span>
               </>
             ) : null}
+            {project.extraLinks.map((link) => (
+              <span key={link.url} className="inline-flex items-center gap-3">
+                <span className="text-ink/35">/</span>
+                <a href={link.url} target="_blank" rel="noreferrer" className="inline-flex items-center gap-2 hover:opacity-70">
+                  {link.label}
+                  <span className="grid h-7 w-7 place-items-center rounded-[8px] border border-ink">
+                    <ArrowIcon />
+                  </span>
+                </a>
+              </span>
+            ))}
           </div>
         </div>
         <p className="max-w-[420px] text-[16px] leading-[1.5] tracking-[-0.02em]">{project.summary}</p>
