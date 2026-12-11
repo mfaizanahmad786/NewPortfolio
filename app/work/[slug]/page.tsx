@@ -56,7 +56,7 @@ export default async function WorkDetail({ params }: { params: Promise<{ slug: s
             ) : null}
             {project.extraLinks.map((link) => (
               <span key={link.url} className="inline-flex items-center gap-3">
-                <span className="text-ink/35">/</span>
+                <span className="text-ink/35 max-[479px]:hidden">/</span>
                 <a href={link.url} target="_blank" rel="noreferrer" className="inline-flex items-center gap-2 hover:opacity-70">
                   {link.label}
                   <span className="grid h-7 w-7 place-items-center rounded-[8px] border border-ink">
