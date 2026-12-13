@@ -88,7 +88,7 @@ const subtitles: Record<string, string> = {
   fasselh: "Environmental Framer Template",
   "sigmen-website": "Elevator Company Website",
   brosplit: "Protein Shake Brand Website",
-  flygo: "Travel Agency Website",
+  flygo: "Brand Design & Frontend Development",
 };
 
 const projectDrafts = projectOrder.map((slug) => parseProject(slug, subtitles[slug] ?? ""));
