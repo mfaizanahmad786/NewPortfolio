@@ -1867,5 +1867,173 @@
       "type": "p",
       "text": "Website & Booking System"
     }
+  ],
+  "flygo": [
+    {
+      "type": "h1",
+      "text": "FlyGo"
+    },
+    {
+      "type": "p",
+      "text": "Category"
+    },
+    {
+      "type": "p",
+      "text": "Travel Agency Website"
+    },
+    {
+      "type": "p",
+      "text": "/"
+    },
+    {
+      "type": "p",
+      "text": "Year"
+    },
+    {
+      "type": "p",
+      "text": "2026"
+    },
+    {
+      "type": "p",
+      "text": "/"
+    },
+    {
+      "type": "p",
+      "text": "Live Link"
+    },
+    {
+      "type": "p",
+      "text": "A one-page website for FLYGO®, an independent international travel agency, with a framed hero built around a taking-off airliner, service cards, a sustainability bento, a carousel of popular routes and a partner section."
+    },
+    {
+      "type": "img",
+      "src": "/media/flygo-cover.webp"
+    },
+    {
+      "type": "h2",
+      "text": "About the Project"
+    },
+    {
+      "type": "p",
+      "text": "FLYGO® presents itself as an independent international travel agency. Its website is a single scrolling page that opens on a Travel Around The World hero and moves through an about intro, What We Do, Why We Do It, Popular Routes and Become a Partner, ending in a footer with a large FLYGO wordmark."
+    },
+    {
+      "type": "p",
+      "text": "The design is clean and editorial: black type on white, pale blue-grey and sand backgrounds, big condensed uppercase headlines, rounded photo cards and aviation photography throughout."
+    },
+    {
+      "type": "h2",
+      "text": "About and What We Do"
+    },
+    {
+      "type": "p",
+      "text": "The about section pairs a short We are international travel agency label with a large statement about accelerating change within the tourism industry, a Read more button and a photo of a wing at sunset. Below it, What We Do shows three photo cards for Aviation, Accommodation and Certifications, with arrow buttons that link down to the routes."
+    },
+    {
+      "type": "img",
+      "src": "/media/flygo-about.webp",
+      "alt": null
+    },
+    {
+      "type": "h2",
+      "text": "Why We Do It"
+    },
+    {
+      "type": "p",
+      "text": "Why We Do It is a bento grid on a pale blue-grey background. Stat tiles such as 76% of travellers wanting to travel more sustainably, 159 MN people who selected lower emissions flights, 83.5 and 8 in 10 sit between photos of aircraft, a wing over the ocean and a plane on the tarmac, and the tiles fade and rise into place as they scroll into view."
+    },
+    {
+      "type": "img",
+      "src": "/media/flygo-why.webp",
+      "alt": null
+    },
+    {
+      "type": "h2",
+      "text": "Popular Routes"
+    },
+    {
+      "type": "p",
+      "text": "Popular Routes is a horizontal carousel of tall destination photos. Each card shows a route such as London to Bangkok, Sydney to Thailand or Paris to Egypt, with travel dates and a starting price. Previous and next buttons scroll the row one card at a time and switch off at either end, and on touch screens the row can be swiped."
+    },
+    {
+      "type": "img",
+      "src": "/media/flygo-routes.webp",
+      "alt": null
+    },
+    {
+      "type": "h2",
+      "text": "Become a Partner"
+    },
+    {
+      "type": "p",
+      "text": "The Become a Partner section sits on a sand-coloured panel with rounded top corners. Four numbered cards cover Collaboration, Networking, Scale and Collective Power, next to a Join today as a partner link."
+    },
+    {
+      "type": "img",
+      "src": "/media/flygo-partner.webp",
+      "alt": null
+    },
+    {
+      "type": "h2",
+      "text": "Sign In, Contact and Language"
+    },
+    {
+      "type": "p",
+      "text": "The navbar has a language menu listing English, Français, Deutsch, Español and اردو, a Sign in button and a Contact button. Sign in and Contact open dialogs over a blurred backdrop: Sign in asks for an email and password, and Contact asks for a name, email and message. Both close with the close button, the Escape key or a click outside, and both run entirely in the browser."
+    },
+    {
+      "type": "img",
+      "src": "/media/flygo-contact.webp",
+      "alt": null
+    },
+    {
+      "type": "h2",
+      "text": "Built to Work on Every Screen"
+    },
+    {
+      "type": "p",
+      "text": "On a phone the hero stacks the headline above the sky window and the plane, the navigation folds into a menu with Sign in and Contact buttons, and the service cards, bento tiles, route cards and partner cards stack into a single column. Sections reveal with fade and slide animations as they scroll into view, and anchor links scroll smoothly between them."
+    },
+    {
+      "type": "img",
+      "src": "/media/flygo-phones.webp",
+      "alt": null
+    },
+    {
+      "type": "h2",
+      "text": "How It Is Built"
+    },
+    {
+      "type": "p",
+      "text": "The site is built with Next.js and React in TypeScript, styled with Tailwind CSS. Headlines use Barlow Condensed and body text uses Inter. Framer Motion handles the animations and Lucide React provides the icons. It is deployed on Vercel."
+    },
+    {
+      "type": "h2",
+      "text": "More Projects"
+    },
+    {
+      "type": "img",
+      "src": "/media/brosplit-cover.webp"
+    },
+    {
+      "type": "h3",
+      "text": "BroSplit"
+    },
+    {
+      "type": "p",
+      "text": "Protein Shake Brand Website"
+    },
+    {
+      "type": "img",
+      "src": "/media/sigmen-cover.webp"
+    },
+    {
+      "type": "h3",
+      "text": "Sigmen"
+    },
+    {
+      "type": "p",
+      "text": "Elevator Company Website"
+    }
   ]
 }
