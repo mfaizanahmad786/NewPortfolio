@@ -113,6 +113,7 @@ export const projectOrder = [
   "khatm-quran-app",
   "sigmen-website",
   "brosplit",
+  "flygo",
   "najm",
   "damas",
   "kavi",
@@ -131,6 +132,7 @@ export const liveLinks: Record<string, string> = {
   aiwings: "https://aiwings.io/",
   "sigmen-website": "https://www.sigmen.com/",
   brosplit: "https://brosplit.fit/",
+  flygo: "https://flygo-liart.vercel.app/",
   abjad: "https://framer.link/7SZ272J?duplicateType=siteTemplate",
   fasselh: "https://framer.link/QI5toer?duplicateType=siteTemplate",
 };
