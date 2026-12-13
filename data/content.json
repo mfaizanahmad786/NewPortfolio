@@ -1879,7 +1879,7 @@
     },
     {
       "type": "p",
-      "text": "Travel Agency Website"
+      "text": "Brand Design & Frontend Development"
     },
     {
       "type": "p",
@@ -1903,7 +1903,7 @@
     },
     {
       "type": "p",
-      "text": "A one-page website for FLYGO®, an independent international travel agency, with a framed hero built around a taking-off airliner, service cards, a sustainability bento, a carousel of popular routes and a partner section."
+      "text": "Brand identity and frontend build for FLYGO®, an independent international travel agency: a 60-30-10 colour system, a boarding pass design and a responsive one-page website with a framed hero, a sustainability bento and a popular routes carousel."
     },
     {
       "type": "img",
@@ -1915,11 +1915,28 @@
     },
     {
       "type": "p",
-      "text": "FLYGO® presents itself as an independent international travel agency. Its website is a single scrolling page that opens on a Travel Around The World hero and moves through an about intro, What We Do, Why We Do It, Popular Routes and Become a Partner, ending in a footer with a large FLYGO wordmark."
+      "text": "FLYGO® presents itself as an independent international travel agency. The project covers both sides of the brand: the visual identity, with its colour system and a boarding pass as brand collateral, and the frontend build of its website. The site is a single scrolling page that opens on a Travel Around The World hero and moves through an about intro, What We Do, Why We Do It, Popular Routes and Become a Partner, ending in a footer with a large FLYGO wordmark."
     },
     {
       "type": "p",
-      "text": "The design is clean and editorial: black type on white, pale blue-grey and sand backgrounds, big condensed uppercase headlines, rounded photo cards and aviation photography throughout."
+      "text": "The look is clean and editorial, built to make the airline stand out: black type on white, pale blue-grey and sand backgrounds, big condensed uppercase headlines, rounded photo cards and aviation photography throughout."
+    },
+    {
+      "type": "h2",
+      "text": "Brand Identity: Colour System and Collateral"
+    },
+    {
+      "type": "p",
+      "text": "The FLYGO® colour palette follows a 60-30-10 system. Cloud Mist (#F0F4F6) and Pure White (#FFFFFF) are the dominant colours, used for page and section backgrounds and for cards, the navbar and panels. Warm Sand (#F6F4F0) and Jet Black (#000000) are the secondary colours, for the partner section surface and for type, buttons and dark cards. Sky Blue (#6B99BC) is the 10% accent, drawn from the hero sky and used for highlights."
+    },
+    {
+      "type": "p",
+      "text": "The same identity carries into a boarding pass design for flight FG 402 from London Heathrow to Bangkok Suvarnabhumi. It uses the black header with the FLYGO® wordmark, the sky blue accent line and flight pill, condensed airport codes and a perforated stub with a QR code, so the brand reads the same on the website and on its travel collateral."
+    },
+    {
+      "type": "img",
+      "src": "/media/flygo-brand.webp",
+      "alt": null
     },
     {
       "type": "h2",
@@ -1992,7 +2009,7 @@
     },
     {
       "type": "p",
-      "text": "On a phone the hero stacks the headline above the sky window and the plane, the navigation folds into a menu with Sign in and Contact buttons, and the service cards, bento tiles, route cards and partner cards stack into a single column. Sections reveal with fade and slide animations as they scroll into view, and anchor links scroll smoothly between them."
+      "text": "The frontend is responsive across desktop and phone. On a phone the hero stacks the headline above the sky window and the plane, the navigation folds into a menu with Sign in and Contact buttons, and the service cards, bento tiles, route cards and partner cards stack into a single column. Sections reveal with fade and slide animations as they scroll into view, and anchor links scroll smoothly between them."
     },
     {
       "type": "img",
@@ -2005,7 +2022,7 @@
     },
     {
       "type": "p",
-      "text": "The site is built with Next.js and React in TypeScript, styled with Tailwind CSS. Headlines use Barlow Condensed and body text uses Inter. Framer Motion handles the animations and Lucide React provides the icons. It is deployed on Vercel."
+      "text": "The site is built with Next.js and React in TypeScript, styled with Tailwind CSS, where the brand colours are set up as theme colours: mist, sand and sky. Headlines use Barlow Condensed and body text uses Inter. Framer Motion handles the animations and Lucide React provides the icons. It is deployed on Vercel."
     },
     {
       "type": "h2",
