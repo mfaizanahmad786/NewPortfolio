@@ -24,6 +24,6 @@ npm start
 
 - `/` — home
 - `/work` — all projects
-- `/work/[slug]` — case studies (Damas, Najm, Kavi, Sham, AiWings, Abjad, Faseelh)
+- `/work/[slug]` — case studies (Speed Speak, Trexfer POS, Khatm, Sigmen, BroSplit, FlyGo)
 
 Images from the live site are stored in `public/media`.

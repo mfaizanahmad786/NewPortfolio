@@ -114,27 +114,13 @@ export const projectOrder = [
   "sigmen-website",
   "brosplit",
   "flygo",
-  "najm",
-  "damas",
-  "kavi",
-  "sham",
-  "aiwings",
-  "abjad",
-  "fasselh",
 ] as const;
 
 export const liveLinks: Record<string, string> = {
   speedspeak: "https://www.speedspeak.co.uk/",
-  damas: "https://framer.link/KhRj2A5?duplicateType=siteTemplate",
-  najm: "https://framer.link/iij2V3q?duplicateType=siteTemplate",
-  kavi: "https://kavi-template.framer.website/",
-  sham: "https://framer.link/Kf2Jejr?duplicateType=siteTemplate",
-  aiwings: "https://aiwings.io/",
   "sigmen-website": "https://www.sigmen.com/",
   brosplit: "https://brosplit.fit/",
   flygo: "https://flygo-liart.vercel.app/",
-  abjad: "https://framer.link/7SZ272J?duplicateType=siteTemplate",
-  fasselh: "https://framer.link/QI5toer?duplicateType=siteTemplate",
 };
 
 export type ExtraLink = { label: string; url: string };
