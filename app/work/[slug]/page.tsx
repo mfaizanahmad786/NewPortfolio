@@ -70,7 +70,7 @@ export default async function WorkDetail({ params }: { params: Promise<{ slug: s
         <p className="max-w-[420px] text-[16px] leading-[1.5] tracking-[-0.02em]">{project.summary}</p>
       </div>
       <div className="mt-12">
-        <RichText blocks={project.blocks} wide />
+        <RichText blocks={project.blocks} wide projectName={project.title} />
       </div>
       {project.related.length > 0 && (
         <section className="mt-20">

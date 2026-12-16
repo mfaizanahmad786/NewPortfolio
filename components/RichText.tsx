@@ -5,14 +5,15 @@ type Node =
   | { kind: "p"; text: string }
   | { kind: "quote"; text: string }
   | { kind: "ul"; items: string[] }
-  | { kind: "images"; srcs: string[] };
+  | { kind: "images"; images: { src: string; alt: string }[] };
 
 function isQuote(text: string) {
   return /^[“"]/.test(text) || (text.includes("–") && text.length < 220 && /[“"]/.test(text));
 }
 
-export function blocksToNodes(blocks: RawBlock[]): Node[] {
+export function blocksToNodes(blocks: RawBlock[], projectName = ""): Node[] {
   const nodes: Node[] = [];
+  let heading = "";
   const items: string[] = [];
 
   const flushItems = () => {
@@ -21,24 +22,27 @@ export function blocksToNodes(blocks: RawBlock[]): Node[] {
     items.length = 0;
   };
 
-  const flushImagesInto = (srcs: string[]) => {
-    if (!srcs.length) return;
-    nodes.push({ kind: "images", srcs: [...srcs] });
-    srcs.length = 0;
+  const flushImagesInto = (imgs: { src: string; alt: string }[]) => {
+    if (!imgs.length) return;
+    nodes.push({ kind: "images", images: [...imgs] });
+    imgs.length = 0;
   };
 
-  const imageBuf: string[] = [];
+  const imageBuf: { src: string; alt: string }[] = [];
 
   for (const block of blocks) {
     if (block.type === "img" && block.src) {
       flushItems();
-      imageBuf.push(media(block.src));
+      // Prefer the block's own alt; otherwise name it from the nearest heading and the project.
+      const fallback = [projectName, heading].filter(Boolean).join(": ");
+      imageBuf.push({ src: media(block.src), alt: block.alt?.trim() || fallback });
       if (imageBuf.length === 2) flushImagesInto(imageBuf);
       continue;
     }
     flushImagesInto(imageBuf);
     if ((block.type === "h2" || block.type === "h3") && block.text) {
       flushItems();
+      heading = block.text;
       nodes.push({ kind: block.type, text: block.text });
       continue;
     }
@@ -59,8 +63,16 @@ export function blocksToNodes(blocks: RawBlock[]): Node[] {
   return nodes;
 }
 
-export function RichText({ blocks, wide = false }: { blocks: RawBlock[]; wide?: boolean }) {
-  const nodes = blocksToNodes(blocks);
+export function RichText({
+  blocks,
+  wide = false,
+  projectName = "",
+}: {
+  blocks: RawBlock[];
+  wide?: boolean;
+  projectName?: string;
+}) {
+  const nodes = blocksToNodes(blocks, projectName);
   return (
     <div className="space-y-7">
       {nodes.map((node, i) => {
@@ -95,15 +107,15 @@ export function RichText({ blocks, wide = false }: { blocks: RawBlock[]; wide?: 
           );
         }
         if (node.kind === "images") {
-          if (node.srcs.length === 1) {
+          if (node.images.length === 1) {
             return (
-              <img key={i} src={node.srcs[0]} alt="" className={`w-full rounded-card object-cover ${wide ? "" : ""}`} />
+              <img key={i} src={node.images[0].src} alt={node.images[0].alt} className={`w-full rounded-card object-cover ${wide ? "" : ""}`} />
             );
           }
           return (
             <div key={i} className="grid gap-6 min-[810px]:grid-cols-2 min-[810px]:gap-10">
-              {node.srcs.map((src) => (
-                <img key={src} src={src} alt="" className="aspect-[4/3] w-full rounded-card object-cover" />
+              {node.images.map(({ src, alt }) => (
+                <img key={src} src={src} alt={alt} className="aspect-[4/3] w-full rounded-card object-cover" />
               ))}
             </div>
           );
