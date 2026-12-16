@@ -27,7 +27,7 @@ export function ProjectCard({
       <div className={`overflow-hidden rounded-card bg-[#ece8e2] ${imageClass}`}>
         <img
           src={image}
-          alt=""
+          alt={subtitle ? `${title}, ${subtitle}` : title}
           className="h-full w-full object-cover transition-transform duration-700 ease-out group-hover:scale-[1.035]"
         />
       </div>
